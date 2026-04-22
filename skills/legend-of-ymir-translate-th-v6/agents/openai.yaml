@@ -1,0 +1,4 @@
+interface:
+  display_name: "Legend of YMIR Thai v6"
+  short_description: "Translate YMIR text with EN/TH glossary v6"
+  default_prompt: "Use $legend-of-ymir-translate-th-v6 to translate Legend of YMIR text or TXT/CSV files from English to Thai with the refreshed EN/TH StringALL glossary, override checks, and strict formatting preservation."

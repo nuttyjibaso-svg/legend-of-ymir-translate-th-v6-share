@@ -1,0 +1,2 @@
+# Python dependencies for shared Codex skills.
+openpyxl>=3.1,<4

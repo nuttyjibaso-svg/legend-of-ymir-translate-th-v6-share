@@ -1,0 +1,40 @@
+{
+  "format_version": "1.0",
+  "entries": [
+    {
+      "english": "Share the loot, Share the glory",
+      "thai": "แบ่งทั้งหมดของเชลยและเกียรติยศ",
+      "note": "Approved live-ops slogan override from user feedback on 2026-04-07."
+    },
+    {
+      "english": "Patch Notes",
+      "thai": "รายละเอียดแพตช์",
+      "note": "Approved manual glossary mirror carried into v6 on 2026-04-22."
+    },
+    {
+      "english": "Schedule (UTC+8)",
+      "thai": "กำหนดการ (UTC+8)",
+      "note": "Approved schedule label override from user feedback on 2026-04-21."
+    },
+    {
+      "english": "Seed Accumulation Period:",
+      "thai": "ช่วงสะสมเมล็ด:",
+      "note": "Approved schedule label override from user feedback on 2026-04-21."
+    },
+    {
+      "english": "Payout Application Period:",
+      "thai": "ช่วงยื่นขอการจ่ายรางวัล:",
+      "note": "Approved schedule label override from user feedback on 2026-04-21."
+    },
+    {
+      "english": "Payout Examination and confirmation period:",
+      "thai": "ช่วงตรวจสอบและยืนยันการจ่ายรางวัล:",
+      "note": "Approved schedule label override from user feedback on 2026-04-21."
+    },
+    {
+      "english": "Payout Distribution:",
+      "thai": "การจ่ายรางวัล:",
+      "note": "Approved schedule label override from user feedback on 2026-04-21."
+    }
+  ]
+}
